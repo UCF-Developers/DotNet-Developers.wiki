@@ -32,3 +32,6 @@ function onEdit(e) {
     $(".k-button.k-button-icontext.k-grid-cancel").attr("title", "Cancel");
 }
 ```
+
+Gist Link
+<script src="https://gist.github.com/UCF-Developers/00498c48274880e8dfa0.js"></script>
